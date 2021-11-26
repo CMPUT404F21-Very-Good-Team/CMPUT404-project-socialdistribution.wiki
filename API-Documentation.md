@@ -2,15 +2,15 @@
 
 **URL:** `https://cmput404-vgt-socialdist.herokuapp.com/service/authors`
 
-**GET:** Retrieve all author profiles on the server paginated.
+* **GET:** Retrieve all author profiles on the server paginated.
 
-**Query Parameters:**
+* **Query Parameters:**
 
-* page: the page to return
+    * page: the page to return
 
-* size: the number of authors per page
+    * size: the number of authors per page
 
-Example data returned:
+* Example data returned:
 ```
 {
     "type": "authors",      
@@ -38,23 +38,23 @@ Example data returned:
 ```
 **URL:** `https://cmput404-vgt-socialdist.herokuapp.com/service/authors/login`
 
-**POST:** Send valid username and password credentials in order to set a cookie with a csrf token for session based authentication. Returns the author profile of the user that logged in.
+* **POST:** Send valid username and password credentials in order to set a cookie with a csrf token for session based authentication. Returns the author profile of the user that logged in.
 
 **URL:** `https://cmput404-vgt-socialdist.herokuapp.com/service/authors/logout`
 
-**POST:** Clears the cookie containing the csrf token.
+* **POST:** Clears the cookie containing the csrf token.
 
 **URL:** `https://cmput404-vgt-socialdist.herokuapp.com/service/authors/register`
 
-**POST:** Send new username and password credentials to create an account on the server. If the server admin has disabled the allow_user_sign_up setting, then the server admin will have to set the user’s account to active before they can login with it.
+* **POST:** Send new username and password credentials to create an account on the server. If the server admin has disabled the allow_user_sign_up setting, then the server admin will have to set the user’s account to active before they can login with it.
 
 ## Author API
 
 **URL:** `https://cmput404-vgt-socialdist.herokuapp.com/service/author/{AUTHOR_ID}`
 
-**GET:** Retrieve the author’s profile.
+* **GET:** Retrieve the author’s profile.
 
-Example data returned:
+  * Example data returned:
 ```
 {
     "type":"author",
@@ -66,15 +66,15 @@ Example data returned:
     "profileImage": "https://i.imgur.com/k7XVwpB.jpeg"
 }
 ```
-**POST:** Update the author’s profile. Expects to receive a json formatted author profile.
+* **POST:** Update the author’s profile. Expects to receive a json formatted author profile.
 
 ## Post API
 
 **URL:** `https://cmput404-vgt-socialdist.herokuapp.com/service/author/{AUTHOR_ID}/posts{POST_ID}`
 
-**GET:** Get the public post.
+* **GET:** Get the public post.
 
-Example data returned:
+  * Example data returned:
 ```
 {
    "type":"post",
@@ -123,28 +123,28 @@ Example data returned:
 "Unlisted":false
 }
 ```
-**POST:** Update the post. (must be authenticated)
+* **POST:** Update the post. (must be authenticated)
 
-**DELETE:** Remove the post.
+* **DELETE:** Remove the post.
 
-**PUT:** Create a post with that post_id.
+* **PUT:** Create a post with that post_id.
 
-**PUT Request with specific post ID:** 
-  Generate empty post, server must fill in the author link since that is in the URL as well as fill in the postID. Auto generate source, 
+  * **PUT Request with specific post ID:** 
+    Generate empty post, server must fill in the author link since that is in the URL as well as fill in the postID. Auto generate source, 
   origin.
 * **Creation URL:** `https://cmput404-vgt-socialdist.herokuapp.com/service/author/{AUTHOR_ID}/posts/`
 
-* **GET:** Get recent posts of author. (paginated)
+  * **GET:** Get recent posts of author. (paginated)
 
-* **POST:** Create a new post but generate a post_id.
+  * **POST:** Create a new post but generate a post_id.
 
 ## Followers API
 
 **URL:** `https://cmput404-vgt-socialdist.herokuapp.com/service/author/{AUTHOR_ID}/followers`
 
-**GET:** Get a list of authors who are followers of the specified author.
+* **GET:** Get a list of authors who are followers of the specified author.
 
-Example data returned:
+  * Example data returned:
 ```
 {
     "type": "followers",      
@@ -173,23 +173,23 @@ Example data returned:
 
 **URL:** `https://cmput404-vgt-socialdist.herokuapp.com/service/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}`
 
-**DELETE:** Removes the chosen author as a follower.
+* **DELETE:** Removes the chosen author as a follower.
 
-**PUT:** Adds the chosen author as a follower.
+* **PUT:** Adds the chosen author as a follower.
 
-**GET:** If the author is a follower then returns the followers profile and a 200 status code. If the author is not a follower returns no data and a 404 status code.
+* **GET:** If the author is a follower then returns the followers profile and a 200 status code. If the author is not a follower returns no data and a 404 status code.
 
 ## Comments API
 
 **URL:** `https://cmput404-vgt-socialdist.herokuapp.com/service/author/{author_id}/posts/{post_id}/comments`
 
-**GET:** Get all comments on the post.
+* **GET:** Get all comments on the post.
 
-**Query Parameters:**
-* page: the page to return
-* size: the number of comments per page
+* **Query Parameters:**
+  * page: the page to return
+  * size: the number of comments per page
 
-Example data returned:
+* Example data returned:
 ```
 {
  "type":"comments",
@@ -217,19 +217,19 @@ Example data returned:
     ]
 }
 ```
-**POST:** If you post an object of “type”:”comment”, it will add your comment to the post.
+* **POST:** If you post an object of “type”:”comment”, it will add your comment to the post.
 
 ## Likes API
 
 **URL:** `https://cmput404-vgt-socialdist.herokuapp.com/service/author/{author_id}/inbox/`
 
-**POST:** Send a like object to the specifies author.
+* **POST:** Send a like object to the specifies author.
 
 **URL:** `https://cmput404-vgt-socialdist.herokuapp.com/service/author/{author_id}/post/{post_id}/likes`
 
 * **GET:** Get a list of likes from other authors on author_id’s post post_id.
 
-Example data returned:
+  * Example data returned:
 ```
 {
      "@context": "https://www.w3.org/ns/activitystreams",
@@ -255,9 +255,9 @@ Example data returned:
 
 **URL:** `https://cmput404-vgt-socialdist.herokuapp.com/service/author/{author_id}/liked`
 
-**GET:** Returns a list of what public things author_id liked.
+* **GET:** Returns a list of what public things author_id liked.
 
-Example data returned:
+* Example data returned:
 ```
 				{
     "type":"liked",
@@ -285,17 +285,17 @@ Example data returned:
 
 **URL:** `https://cmput404-vgt-socialdist.herokuapp.com/service/author/{AUTHOR_ID}/inbox`
 
-**POST:** Send a post, like, or follow request to the author.
+* **POST:** Send a post, like, or follow request to the author.
 
-**DELETE:** Clear the inbox.
+* **DELETE:** Clear the inbox.
 
-**GET:** If authenticated, gets a list of posts sent to {AUTHOR_ID}.
+* **GET:** If authenticated, gets a list of posts sent to {AUTHOR_ID}.
 
-**Query Parameters:**
-* page: the page to return
-* size: the number of comments per page
+  * **Query Parameters:**
+    * page: the page to return
+    * size: the number of comments per page
 
-Example data returned:
+  * Example data returned:
 ```
 {
     "type":"inbox",
@@ -355,6 +355,6 @@ Example data returned:
 ## Internal Client API
 **URL:** `https://cmput404-vgt-socialdist.herokuapp.com/service/internal/feed`
 
-**GET:** Retrieves all public listed posts on the server.
+* **GET:** Retrieves all public listed posts on the server.
 
 

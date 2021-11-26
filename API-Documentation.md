@@ -257,7 +257,7 @@
 
 * **GET:** Returns a list of what public things author_id liked.
 
-* Example data returned:
+  * Example data returned:
 ```
 				{
     "type":"liked",

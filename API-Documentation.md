@@ -1,10 +1,15 @@
 ## Authors API
 
-URL: https://cmput404-vgt-socialdist.herokuapp.com/service/authors
-GET: retrieve all author profiles on the server paginated
-Query Parameters:
-page: the page to return
-size: the number of authors per page
+**URL:** https://cmput404-vgt-socialdist.herokuapp.com/service/authors
+
+**GET:** retrieve all author profiles on the server paginated
+
+**Query Parameters:**
+
+* page: the page to return
+
+* size: the number of authors per page
+
 Example data returned:
 ```
 {

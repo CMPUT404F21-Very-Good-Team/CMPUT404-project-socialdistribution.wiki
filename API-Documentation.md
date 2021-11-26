@@ -36,24 +36,26 @@ Example data returned:
     ]
 }
 ```
-**URL:** https://cmput404-vgt-socialdist.herokuapp.com/service/authors/login
+**URL:** `https://cmput404-vgt-socialdist.herokuapp.com/service/authors/login`
 
-**POST**: send valid username and password credentials in order to set a cookie with a csrf token for session based authentication
+**POST:** send valid username and password credentials in order to set a cookie with a csrf token for session based authentication
 
 Returns the author profile of the user that logged in
 
-**URL:** https://cmput404-vgt-socialdist.herokuapp.com/service/authors/logout
+**URL:** `https://cmput404-vgt-socialdist.herokuapp.com/service/authors/logout`
 
 **POST:** clears the cookie containing the csrf token
 
-**URL:** https://cmput404-vgt-socialdist.herokuapp.com/service/authors/register
+**URL:** `https://cmput404-vgt-socialdist.herokuapp.com/service/authors/register`
 
 **POST:** Send new username and password credentials to create an account on the server. If the server admin has disabled the allow_user_sign_up setting, then the server admin will have to set the user’s account to active before they can login with it.
 
 ## Author API
 
-URL: https://cmput404-vgt-socialdist.herokuapp.com/service/author/{AUTHOR_ID}
-GET: retrieve the author’s profile
+**URL:** `https://cmput404-vgt-socialdist.herokuapp.com/service/author/{AUTHOR_ID}`
+
+**GET:** retrieve the author’s profile
+
 Example data returned:
 ```
 {
@@ -66,12 +68,14 @@ Example data returned:
     "profileImage": "https://i.imgur.com/k7XVwpB.jpeg"
 }
 ```
-POST: Update the author’s profile. Expects to receive a json formatted author profile.
+**POST:** Update the author’s profile. Expects to receive a json formatted author profile.
 
 ## Post API
 
-URL: https://cmput404-vgt-socialdist.herokuapp.com/service/author/{AUTHOR_ID}/posts{POST_ID}
-GET: get the public post
+**URL:** `https://cmput404-vgt-socialdist.herokuapp.com/service/author/{AUTHOR_ID}/posts{POST_ID}`
+
+**GET:** get the public post
+
 Example data returned:
 ```
 {
@@ -121,20 +125,26 @@ Example data returned:
 "Unlisted":false
 }
 ```
-POST: update the post (must be authenticated)
-DELETE: remove the post
-PUT: create a post with that post_id
-PUT Request with specific post ID: 
-Generate empty post, server must fill in the author link since that is in the URL as well as fill in the postID. Auto generate source, origin.
-Creation URL: https://cmput404-vgt-socialdist.herokuapp.com/service/author/{AUTHOR_ID}/posts/
-GET: get recent posts of author (paginated)
-POST: create a new post but generate a post_id
+**POST:** update the post (must be authenticated)
 
+**DELETE:** remove the post
+
+**PUT:** create a post with that post_id
+
+**PUT Request with specific post ID:** 
+  Generate empty post, server must fill in the author link since that is in the URL as well as fill in the postID. Auto generate source, 
+  origin.
+* **Creation URL:** `https://cmput404-vgt-socialdist.herokuapp.com/service/author/{AUTHOR_ID}/posts/`
+
+* **GET:** get recent posts of author (paginated)
+
+* **POST:** create a new post but generate a post_id
 
 ## Followers API
 
-URL: https://cmput404-vgt-socialdist.herokuapp.com/service/author/{AUTHOR_ID}/followers
-GET: get a list of authors who are followers of the specified author
+**URL:** `https://cmput404-vgt-socialdist.herokuapp.com/service/author/{AUTHOR_ID}/followers`
+
+**GET:** get a list of authors who are followers of the specified author
 Example data returned:
 ```
 {
@@ -162,7 +172,7 @@ Example data returned:
 }
 ```    
 
-URL: https://cmput404-vgt-socialdist.herokuapp.com/service/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}
+**URL:** https://cmput404-vgt-socialdist.herokuapp.com/service/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}
 DELETE: Removes the chosen author as a follower
 PUT: Adds the chosen author as a follower
 GET: If the author is a follower then returns the followers profile and a 200 status code. If the author is not a follower returns no data and a 404 status code.

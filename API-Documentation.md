@@ -227,7 +227,7 @@ Example data returned:
 
 **URL:** `https://cmput404-vgt-socialdist.herokuapp.com/service/author/{author_id}/post/{post_id}/likes`
 
-**GET:** Get a list of likes from other authors on author_id’s post post_id.
+* **GET:** Get a list of likes from other authors on author_id’s post post_id.
 
 Example data returned:
 ```
@@ -249,12 +249,14 @@ Example data returned:
 ```
 **URL:** `https://cmput404-vgt-socialdist.herokuapp.com/service/author/{author_id}/post/{post_id}/comments/{comment_id}/likes`
 
-**GET:** Get a list of likes from other authors on author_id’s post post_id comment comment_id.
+* **GET:** Get a list of likes from other authors on author_id’s post post_id comment comment_id.
 
 ## Liked API
 
-URL: https://cmput404-vgt-socialdist.herokuapp.com/service/author/{author_id}/liked
-GET returns a list of what public things author_id liked
+**URL:** `https://cmput404-vgt-socialdist.herokuapp.com/service/author/{author_id}/liked`
+
+**GET:** Returns a list of what public things author_id liked.
+
 Example data returned:
 ```
 				{
@@ -278,15 +280,21 @@ Example data returned:
     ]
 }
 ```
+
 ## Inbox API
 
-URL: https://cmput404-vgt-socialdist.herokuapp.com/service/author/{AUTHOR_ID}/inbox
-POST: send a post, like, or follow request to the author
-DELETE: clear the inbox
-GET: if authenticated, gets a list of posts sent to {AUTHOR_ID}
-Query Parameters:
-page: the page to return
-size: the number of comments per page
+**URL:** `https://cmput404-vgt-socialdist.herokuapp.com/service/author/{AUTHOR_ID}/inbox`
+
+**POST:** Send a post, like, or follow request to the author.
+
+**DELETE:** Clear the inbox.
+
+**GET:** If authenticated, gets a list of posts sent to {AUTHOR_ID}.
+
+**Query Parameters:**
+* page: the page to return
+* size: the number of comments per page
+
 Example data returned:
 ```
 {
@@ -346,6 +354,7 @@ Example data returned:
 
 ## Internal Client API
 **URL:** `https://cmput404-vgt-socialdist.herokuapp.com/service/internal/feed`
+
 **GET:** Retrieves all public listed posts on the server.
 
 

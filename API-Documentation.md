@@ -36,13 +36,19 @@ Example data returned:
     ]
 }
 ```
-URL: https://cmput404-vgt-socialdist.herokuapp.com/service/authors/login
-POST: send valid username and password credentials in order to set a cookie with a csrf token for session based authentication
+**URL:** https://cmput404-vgt-socialdist.herokuapp.com/service/authors/login
+
+**POST**: send valid username and password credentials in order to set a cookie with a csrf token for session based authentication
+
 Returns the author profile of the user that logged in
-URL: https://cmput404-vgt-socialdist.herokuapp.com/service/authors/logout
-POST: clears the cookie containing the csrf token
-URL: https://cmput404-vgt-socialdist.herokuapp.com/service/authors/register
-POST: Send new username and password credentials to create an account on the server. If the server admin has disabled the allow_user_sign_up setting, then the server admin will have to set the user’s account to active before they can login with it.
+
+**URL:** https://cmput404-vgt-socialdist.herokuapp.com/service/authors/logout
+
+**POST:** clears the cookie containing the csrf token
+
+**URL:** https://cmput404-vgt-socialdist.herokuapp.com/service/authors/register
+
+**POST:** Send new username and password credentials to create an account on the server. If the server admin has disabled the allow_user_sign_up setting, then the server admin will have to set the user’s account to active before they can login with it.
 
 ## Author API
 

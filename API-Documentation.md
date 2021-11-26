@@ -364,7 +364,7 @@
   * Example data returned:
 ```
 {
-   "type":"post",
+   "type":"feed",
    "title":"A post title about a post about web dev",    
    "id":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e/posts/764efa883dda1e11db47671c4a3bbd9e",
    "source":"http://lastplaceigotthisfrom.com/posts/yyyyy",

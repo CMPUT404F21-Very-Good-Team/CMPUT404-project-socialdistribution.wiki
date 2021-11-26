@@ -325,6 +325,7 @@ Example data returned:
 ```
 
 ## Internal Client API
-
+**URL:** `service/internal/feed`
+**GET:** Retrieves all public listed posts on the server.
 
 

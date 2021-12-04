@@ -142,6 +142,8 @@
 
   * **POST:** Create a new post but generate a post_id.
 
+**Note:** appending /raw to the end of the URL will return the raw content as byte data.
+
 ## Followers API
 
 **URL:** `https://cmput404-vgt-socialdist.herokuapp.com/service/author/{AUTHOR_ID}/followers`
